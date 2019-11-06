@@ -45,3 +45,4 @@ PTNM如名称所描述的那样，需要参与者以项目的形式开展，PTNM
 - [PT-1920-21 / PTNM-P-008 / 自助3D打印机]()
 
 ### --联系我们--
+**微信-** MakerAsso / **QQ-** [2967932298](https://user.qzone.qq.com/2967932298?source=namecardhoverqzone) / **微博-** [SWJTUMakerAsso](https://user.qzone.qq.com/2967932298?source=namecardhoverqzone) / **BiliBili-** [MakerAsso](https://space.bilibili.com/431767016) / **E-Mail-** makerasso@qq.com
